@@ -1,7 +1,7 @@
 class Solution {
 public:
     int search(vector<int>& arr, int tar) {
-        int n=arr.size(); // revise 
+        int n=arr.size(); // revise it
         int lo=0, hi=n-1;
         while(lo<=hi){
             int mid=lo+(hi-lo)/2;
