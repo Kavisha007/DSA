@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Kavisha007/DSA/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Kavisha007/DSA/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kavisha007/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Kavisha007/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Kavisha007/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Kavisha007/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kavisha007/DSA/tree/master/0283-move-zeroes) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Kavisha007/DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Kavisha007/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/Kavisha007/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Kavisha007/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kavisha007/DSA/tree/master/0268-missing-number) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Kavisha007/DSA/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Kavisha007/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/Kavisha007/DSA/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Kavisha007/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Kavisha007/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kavisha007/DSA/tree/master/0268-missing-number) |
 | [0881-boats-to-save-people](https://github.com/Kavisha007/DSA/tree/master/0881-boats-to-save-people) |
@@ -100,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Kavisha007/DSA/tree/master/0169-majority-element) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Kavisha007/DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Math
 |  |
@@ -147,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Kavisha007/DSA/tree/master/0169-majority-element) |
 | [0493-reverse-pairs](https://github.com/Kavisha007/DSA/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
 |  |
@@ -176,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kavisha007/DSA/tree/master/0075-sort-colors) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Kavisha007/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
