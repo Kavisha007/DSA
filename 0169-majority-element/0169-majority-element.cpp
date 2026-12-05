@@ -1,7 +1,7 @@
 class Solution {
 public:
-    int majorityElement(vector<int>& nums) { // revise
-        int candidate = 0;
+    int majorityElement(vector<int>& nums) { // revise it
+        int candidate = 0; 
         int count = 0;
 
         for (int num : nums) {
