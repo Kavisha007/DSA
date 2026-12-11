@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Kavisha007/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Kavisha007/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Kavisha007/DSA/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/Kavisha007/DSA/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Kavisha007/DSA/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Kavisha007/DSA/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Kavisha007/DSA/tree/master/0540-single-element-in-a-sorted-array) |
@@ -48,11 +49,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Kavisha007/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Kavisha007/DSA/tree/master/0283-move-zeroes) |
 | [0443-string-compression](https://github.com/Kavisha007/DSA/tree/master/0443-string-compression) |
+| [0455-assign-cookies](https://github.com/Kavisha007/DSA/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Kavisha007/DSA/tree/master/0881-boats-to-save-people) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Kavisha007/DSA/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/Kavisha007/DSA/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Kavisha007/DSA/tree/master/0881-boats-to-save-people) |
 ## Hash Table
 |  |
@@ -79,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Kavisha007/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Kavisha007/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kavisha007/DSA/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/Kavisha007/DSA/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Kavisha007/DSA/tree/master/0881-boats-to-save-people) |
 ## Matrix
 |  |
@@ -183,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kavisha007/DSA/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/Kavisha007/DSA/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
