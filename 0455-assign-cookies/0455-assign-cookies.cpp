@@ -1,4 +1,4 @@
-class Solution { // rev
+class Solution { // revise
 public:
     int findContentChildren(vector<int>& g, vector<int>& s) {
 
