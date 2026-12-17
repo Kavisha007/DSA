@@ -1,4 +1,4 @@
-class Solution { // revise it
+class Solution { // revise itt
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
         
