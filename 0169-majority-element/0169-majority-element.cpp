@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int majorityElement(vector<int>& nums) { // revise itt
+    int majorityElement(vector<int>& nums) { // revise it
         int candidate = 0; 
         int count = 0;
 
